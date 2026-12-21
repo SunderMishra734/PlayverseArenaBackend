@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/PlayverseArena.API/.vs/PlayverseArena.API
+/PlayverseArena.API/bin/Debug/net9.0
+/PlayverseArena.API/obj
+*.user
