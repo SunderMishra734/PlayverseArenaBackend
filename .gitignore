@@ -6,3 +6,4 @@
 /PlayverseArena.API/bin/Debug/net9.0
 /PlayverseArena.API/obj
 *.user
+/PlayverseArena.API/.vs/ProjectEvaluation
