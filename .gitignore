@@ -7,3 +7,10 @@
 /PlayverseArena.API/obj
 *.user
 /PlayverseArena.API/.vs/ProjectEvaluation
+/PlayverseArena.Application/bin/Debug/net9.0
+/PlayverseArena.Application/obj
+/PlayverseArena.Core/bin/Debug/net9.0
+/PlayverseArena.Infrastructure/bin/Debug/net9.0
+/PlayverseArena.Infrastructure/obj/Debug/net9.0
+/PlayverseArena.Core/obj
+/PlayverseArena.Infrastructure/obj
