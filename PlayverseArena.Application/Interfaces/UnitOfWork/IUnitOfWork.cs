@@ -1,4 +1,4 @@
-﻿using PlayverseArena.Application.Interfaces.Repositories;
+using PlayverseArena.Application.Interfaces.Repositories;
 
 namespace PlayverseArena.Application.Interfaces.UnitOfWork
 {
@@ -6,5 +6,6 @@ namespace PlayverseArena.Application.Interfaces.UnitOfWork
     {
         IJWTHandlerRepository JWTHandlerRepository { get; }
         IAuthRepository AuthRepository { get; }
+        IUserRepository UserRepository { get; }
     }
 }
