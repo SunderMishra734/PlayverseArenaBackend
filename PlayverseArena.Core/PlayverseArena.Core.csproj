@@ -8,7 +8,6 @@
 
   <ItemGroup>
     <Folder Include="DBEntities\" />
-    <Folder Include="ModelEntities\" />
   </ItemGroup>
 
 </Project>

@@ -18,5 +18,7 @@ public partial class User
 
     public DateTime? UpdatedAt { get; set; }
 
+    public DateTime? LastLogin { get; set; }
+
     public virtual ICollection<Ticket> Tickets { get; set; } = new List<Ticket>();
 }
